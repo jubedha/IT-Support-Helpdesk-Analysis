@@ -1,0 +1,501 @@
+Incident_ID,Open_Date,Close_Date,Application,Category,Priority,Status,Assigned_Team,Assigned_Agent,Resolution_Hours,SLA_Hours,Customer_Satisfaction
+INC0001,27-02-2026 00:47,27-02-2026 11:29,Inventory System,Access,High,Resolved,Infrastructure,Agent_14,10.7,8,NULL
+INC0002,17-01-2026 00:05,17-01-2026 00:59,Inventory System,Data Issue,High,Closed,L1 Support,Agent_15,0.9,8,2
+INC0003,23-05-2026 00:48,NULL,Payroll,Performance,Low,In Progress,L1 Support,Agent_11,NULL,48,3
+INC0004,22-02-2026 02:24,NULL,Payroll,Access,High,In Progress,Database Team,Agent_18,NULL,8,5
+INC0005,05-03-2026 12:05,NULL,Payroll,Integration,Medium,In Progress,L1 Support,Agent_03,NULL,24,5
+INC0006,24-01-2026 21:14,NULL,HR Portal,Data Issue,Medium,Open,L2 Support,Agent_15,NULL,24,2
+INC0007,06-07-2026 05:23,07-07-2026 11:53,HR Portal,Integration,Medium,Closed,L1 Support,Agent_18,30.5,24,NULL
+INC0008,06-05-2026 05:29,NULL,Inventory System,Performance,Medium,Open,L2 Support,Agent_02,NULL,24,NULL
+INC0009,28-04-2026 01:51,28-04-2026 05:15,Payroll,Performance,High,Resolved,Database Team,Agent_13,3.4,8,5
+INC0010,23-08-2026 04:16,NULL,Payroll,Service Request,High,In Progress,Infrastructure,Agent_14,NULL,8,5
+INC0011,26-10-2026 12:23,NULL,CRM,Access,High,Open,Application Support,Agent_04,NULL,8,5
+INC0012,20-03-2026 20:10,21-03-2026 02:10,Inventory System,Data Issue,Low,Resolved,Infrastructure,Agent_09,6,48,4
+INC0013,11-10-2026 00:43,NULL,Payroll,Service Request,Medium,In Progress,L2 Support,Unassigned,NULL,24,5
+INC0014,31-05-2026 13:10,NULL,Payroll,Integration,Medium,Open,L1 Support,Agent_17,NULL,24,NULL
+INC0015,24-02-2026 20:19,25-02-2026 13:55,Finance App,Integration,Low,Closed,Infrastructure,Agent_01,17.6,48,3
+INC0016,15-06-2026 15:01,16-06-2026 05:13,Finance App,Access,High,Resolved,L1 Support,Agent_19,14.2,8,3
+INC0017,10-02-2026 02:46,11-02-2026 11:46,Finance App,Service Request,Medium,Resolved,Database Team,Agent_18,33,24,2
+INC0018,26-03-2026 08:33,27-03-2026 03:15,Finance App,Service Request,Low,Resolved,L2 Support,Agent_13,18.7,48,5
+INC0019,11-07-2026 14:57,12-07-2026 01:03,HR Portal,Integration,Medium,Resolved,Infrastructure,Agent_08,10.1,24,3
+INC0020,23-04-2026 00:04,23-04-2026 03:28,Payroll,Access,Medium,Resolved,Infrastructure,Agent_08,3.4,24,1
+INC0021,23-05-2026 21:31,24-05-2026 11:01,Inventory System,Data Issue,High,Resolved,L1 Support,Agent_16,13.5,8,5
+INC0022,28-07-2026 06:06,28-07-2026 12:30,HR Portal,Service Request,High,Resolved,Application Support,Agent_02,6.4,8,4
+INC0023,26-07-2026 23:21,27-07-2026 16:21,CRM,Performance,Low,Resolved,Database Team,Agent_06,17,48,5
+INC0024,23-05-2026 14:15,26-05-2026 12:09,HR Portal,Access,Low,Resolved,Infrastructure,Agent_01,69.9,48,5
+INC0025,17-02-2026 07:10,18-02-2026 20:34,Finance App,Data Issue,Medium,Closed,Application Support,Agent_13,37.4,24,1
+INC0026,16-05-2026 14:18,NULL,CRM,Performance,Medium,Open,L1 Support,Agent_10,NULL,24,5
+INC0027,22-04-2026 01:37,22-04-2026 15:31,Inventory System,Data Issue,Medium,Resolved,Infrastructure,Agent_17,13.9,24,1
+INC0028,22-03-2026 01:32,22-03-2026 10:20,Finance App,Data Issue,High,Resolved,Application Support,Agent_19,8.8,8,NULL
+INC0029,07-05-2026 18:38,07-05-2026 23:32,Inventory System,Bug,Critical,Resolved,L2 Support,Agent_07,4.9,4,5
+INC0030,10-06-2026 07:16,10-06-2026 20:34,HR Portal,Access,Medium,Closed,Database Team,Agent_20,13.3,24,3
+INC0031,16-10-2026 03:04,16-10-2026 09:16,HR Portal,Performance,Medium,Closed,L2 Support,Agent_10,6.2,24,3
+INC0032,22-03-2026 14:53,24-03-2026 09:23,inventory system,Access,Medium,Resolved,Infrastructure,Agent_10,42.5,24,NULL
+INC0033,23-02-2026 04:16,23-02-2026 12:28,Payroll,Integration,High,Resolved,L1 Support,Agent_11,8.2,8,3
+INC0034,15-04-2026 21:40,16-04-2026 19:46,HR Portal,Service Request,Low,Closed,Database Team,Agent_09,22.1,48,1
+INC0035,23-01-2026 00:21,23-01-2026 12:03,CRM,Integration,Medium,Closed,Database Team,Agent_18,11.7,24,NULL
+INC0036,05-01-2026 03:04,NULL,Inventory System,Access,Low,In Progress,L2 Support,Agent_19,NULL,48,2
+INC0037,10-10-2026 04:27,10-10-2026 17:27,Payroll,Performance,High,Resolved,L1 Support,Agent_04,13,8,1
+INC0038,01-07-2026 17:56,NULL,Finance App,Performance,Low,Open,L1 Support,Agent_06,NULL,48,NULL
+INC0039,31-07-2026 00:11,01-08-2026 16:23,Finance App,Bug,Medium,Resolved,L1 Support,Agent_04,40.2,24,NULL
+INC0040,15-07-2026 01:54,16-07-2026 17:36,Payroll,Performance,Medium,Resolved,L1 Support,Agent_01,39.7,24,3
+INC0041,09-04-2026 12:21,09-04-2026 23:33,Inventory System,Data Issue,High,Resolved,Infrastructure,Agent_11,11.2,8,3
+INC0042,15-01-2026 03:56,18-01-2026 15:08,HR Portal,Access,Low,Resolved,Infrastructure,Agent_14,83.2,48,3
+INC0043,26-06-2026 23:50,27-06-2026 07:26,Inventory System,Performance,High,Closed,L2 Support,Agent_02,7.6,8,4
+INC0044,12-08-2026 00:33,14-08-2026 14:51,Finance App,Bug,Low,Closed,Database Team,Agent_03,62.3,48,NULL
+INC0045,19-06-2026 19:20,21-06-2026 10:14,Payroll,Service Request,MEDIUM,Resolved,Database Team,Agent_11,38.9,24,5
+INC0046,26-07-2026 22:18,28-07-2026 03:12,Finance App,Integration,Medium,Resolved,Infrastructure,Agent_10,28.9,24,4
+INC0047,27-07-2026 17:53,27-07-2026 21:17,Inventory System,Service Request,Critical,Resolved,L2 Support,Agent_15,3.4,4,5
+INC0048,15-08-2026 14:43,16-08-2026 03:43,Finance App,Service Request,High,Resolved,Application Support,Agent_10,13,8,NULL
+INC0049,21-09-2026 21:40,23-09-2026 14:52,Payroll,Performance,Medium,Resolved,L1 Support,Agent_05,41.2,24,2
+INC0050,13-01-2026 01:15,15-01-2026 19:45,CRM,Service Request,Low,Closed,Infrastructure,Agent_07,66.5,48,4
+INC0051,16-07-2026 15:25,16-07-2026 16:01,CRM,Performance,High,Closed,L1 Support,Agent_17,0.6,8,1
+INC0052,26-08-2026 01:35,NULL,Finance App,Data Issue,High,In Progress,Infrastructure,Agent_18,NULL,8,4
+INC0053,12-06-2026 14:39,NULL,Inventory System,Data Issue,Low,Open,L1 Support,Agent_16,NULL,48,4
+INC0054,19-08-2026 08:48,19-08-2026 19:54,CRM,Service Request,High,Closed,L1 Support,Agent_09,11.1,8,5
+INC0055,14-08-2026 02:45,14-08-2026 07:39,HR Portal,Performance,High,Resolved,L1 Support,Agent_08,4.9,8,5
+INC0056,16-07-2026 22:09,17-07-2026 16:03,CRM,Data Issue,Medium,Resolved,Application Support,Agent_07,17.9,24,5
+INC0057,04-08-2026 12:57,NULL,Inventory System,Data Issue,Medium,Open,Database Team,Agent_01,NULL,24,1
+INC0058,30-06-2026 09:48,NULL,Inventory System,Service Request,Medium,Open,Infrastructure,Unassigned,NULL,24,4
+INC0059,23-04-2026 15:14,23-04-2026 21:08,CRM,Service Request,High,Closed,L1 Support,Agent_15,5.9,8,NULL
+INC0060,07-03-2026 19:34,07-03-2026 23:52,HR Portal,Service Request,Critical,Resolved,Database Team,Agent_05,4.3,4,1
+INC0061,25-08-2026 05:03,25-08-2026 11:51,CRM,Bug,High,Resolved,Database Team,Agent_09,6.8,8,3
+INC0062,11-02-2026 15:01,13-02-2026 08:07,HR Portal,Service Request,Medium,Resolved,Application Support,Agent_01,41.1,24,2
+INC0063,07-05-2026 06:53,07-05-2026 08:11,HR Portal,Integration,Critical,Resolved,L1 Support,Agent_15,1.3,4,NULL
+INC0064,12-05-2026 11:10,NULL,HR Portal,Performance,Medium,Open,L2 Support,Agent_04,NULL,24,NULL
+INC0065,24-10-2026 00:59,24-10-2026 14:47,Finance App,Access,High,Closed,Infrastructure,Agent_08,13.8,8,4
+INC0066,22-02-2026 22:49,NULL,Inventory System,Access,High,In Progress,L2 Support,Agent_18,NULL,8,1
+INC0067,08-08-2026 21:23,08-08-2026 21:59,CRM,Access,Critical,Closed,Database Team,Agent_12,0.6,4,4
+INC0068,24-08-2026 22:09,NULL,Payroll,Integration,Medium,In Progress,Infrastructure,Agent_16,NULL,24,NULL
+INC0069,27-08-2026 13:52,29-08-2026 02:46,Payroll,Data Issue,Medium,Resolved,L1 Support,Agent_15,36.9,24,1
+INC0070,19-10-2026 19:42,21-10-2026 08:30,CRM,Performance,Medium,Resolved,L2 Support,Agent_09,36.8,24,2
+INC0071,24-06-2026 08:56,NULL,HR Portal,Integration,Medium,Open,L1 Support,Agent_03,NULL,24,5
+INC0072,04-05-2026 23:26,NULL,CRM,Service Request,Medium,In Progress,Database Team,Agent_15,NULL,24,NULL
+INC0073,09-01-2026 02:18,NULL,Inventory System,Bug,High,In Progress,Database Team,Agent_18,NULL,8,3
+INC0074,29-09-2026 11:27,30-09-2026 18:09,Payroll,Bug,Low,Closed,L2 Support,Agent_08,30.7,48,4
+INC0075,03-03-2026 23:12,NULL,Finance App,Performance,High,In Progress,L1 Support,Agent_16,NULL,8,NULL
+INC0076,22-05-2026 23:37,24-05-2026 00:25,Finance App,Bug,Low,Closed,L1 Support,Agent_12,24.8,48,1
+INC0077,02-04-2026 09:00,02-04-2026 11:24,Inventory System,Bug,Medium,resolved,L1 Support,Agent_16,2.4,24,1
+INC0078,22-02-2026 00:36,22-02-2026 05:48,Payroll,Data Issue,High,Resolved,Application Support,Agent_03,5.2,8,1
+INC0079,25-07-2026 15:04,NULL,Finance App,Integration,Medium,In Progress,L2 Support,Agent_03,NULL,24,2
+INC0080,08-05-2026 03:35,09-05-2026 13:53,Inventory System,Data Issue,Medium,Closed,Database Team,Agent_15,34.3,24,2
+INC0081,02-06-2026 18:27,03-06-2026 03:27,HR Portal,Performance,High,Closed,L1 Support,Agent_09,9,8,NULL
+INC0082,11-02-2026 05:15,11-02-2026 05:45,Inventory System,Data Issue,High,Resolved,L2 Support,Agent_02,0.5,8,4
+INC0083,29-04-2026 09:45,NULL,Finance App,Bug,High,In Progress,Infrastructure,Agent_07,NULL,8,1
+INC0084,06-08-2026 03:34,06-08-2026 07:46,HR Portal,Access,High,Resolved,L1 Support,Agent_10,4.2,8,2
+INC0085,19-10-2026 09:28,NULL,CRM,Bug,High,In Progress,Infrastructure,Agent_18,NULL,8,NULL
+INC0086,10-09-2026 14:05,NULL,Payroll,Integration,Medium,Open,L2 Support,Agent_01,NULL,24,NULL
+INC0087,16-02-2026 07:43,19-02-2026 17:55,Payroll,Integration,Low,Closed,Application Support,Agent_06,82.2,48,NULL
+INC0088,29-08-2026 16:41,31-08-2026 11:47,CRM,Access,Medium,Resolved,Database Team,Agent_12,43.1,24,4
+INC0089,29-07-2026 10:20,NULL,crm,Service Request,Medium,In Progress,Database Team,Agent_10,NULL,24,3
+INC0090,25-07-2026 17:02,26-07-2026 07:20,Inventory System,Access,Medium,Resolved,Infrastructure,Agent_15,14.3,24,4
+INC0091,31-07-2026 01:12,31-07-2026 23:00,HR Portal,Performance,Medium,Closed,L2 Support,Agent_18,21.8,24,4
+INC0092,09-03-2026 09:28,09-03-2026 12:28,Inventory System,Performance,Low,Closed,L1 Support,Agent_10,3,48,NULL
+INC0093,10-10-2026 00:35,11-10-2026 12:59,CRM,Access,Medium,Resolved,L1 Support,Agent_16,36.4,24,1
+INC0094,30-05-2026 16:45,NULL,Finance App,Data Issue,High,In Progress,Infrastructure,Agent_05,NULL,8,4
+INC0095,16-07-2026 06:58,NULL,HR Portal,Bug,Medium,In Progress,Database Team,Agent_11,NULL,24,2
+INC0096,17-09-2026 08:52,NULL,Inventory System,Service Request,Critical,In Progress,Database Team,Agent_05,NULL,4,5
+INC0097,17-08-2026 17:30,18-08-2026 17:12,Payroll,Performance,Medium,Closed,L1 Support,Agent_19,23.7,24,4
+INC0098,16-07-2026 07:54,17-07-2026 16:12,CRM,Data Issue,Medium,Resolved,L1 Support,Agent_16,32.3,24,NULL
+INC0099,19-01-2026 04:32,19-01-2026 13:38,HR Portal,Integration,Low,Resolved,Database Team,Agent_01,9.1,48,4
+INC0100,15-03-2026 13:55,16-03-2026 10:25,Payroll,Integration,Medium,Resolved,Database Team,Agent_03,20.5,24,3
+INC0101,18-06-2026 21:54,NULL,CRM,Integration,Medium,Open,Application Support,Agent_20,NULL,24,NULL
+INC0102,05-02-2026 07:40,05-02-2026 17:52,CRM,Access,Medium,Resolved,Application Support,Agent_15,10.2,24,1
+INC0103,27-03-2026 22:19,30-03-2026 19:13,Payroll,Bug,Low,Resolved,Database Team,Agent_05,68.9,48,3
+INC0104,06-05-2026 16:26,NULL,Finance App,Access,Medium,In Progress,Infrastructure,Unassigned,NULL,24,2
+INC0105,04-05-2026 15:58,05-05-2026 19:40,Payroll,Service Request,Medium,Resolved,Application Support,Agent_15,27.7,24,4
+INC0106,28-05-2026 21:34,29-05-2026 02:52,Payroll,Service Request,High,Resolved,Database Team,Agent_09,5.3,8,5
+INC0107,22-08-2026 09:12,NULL,Finance App,Data Issue,Low,In Progress,Infrastructure,Agent_12,NULL,48,1
+INC0108,22-10-2026 09:44,NULL,CRM,Bug,High,Open,Application Support,Agent_19,NULL,8,NULL
+INC0109,26-01-2026 19:47,NULL,Finance App,Integration,Medium,Open,L2 Support,Agent_08,NULL,24,3
+INC0110,08-04-2026 19:16,NULL,Finance App,Service Request,Medium,In Progress,Application Support,Agent_02,NULL,24,NULL
+INC0111,08-06-2026 14:02,NULL,Payroll,Bug,Medium,In Progress,Database Team,Agent_06,NULL,24,1
+INC0112,13-04-2026 04:50,NULL,Inventory System,Bug,Medium,Open,L1 Support,Agent_09,NULL,24,5
+INC0113,04-09-2026 09:47,NULL,HR Portal,Performance,Low,In Progress,L1 Support,Agent_13,NULL,48,4
+INC0114,13-10-2026 11:05,15-10-2026 09:41,Payroll,Service Request,Low,Resolved,L2 Support,Agent_19,46.6,48,4
+INC0115,15-07-2026 20:23,15-07-2026 21:11,Payroll,Integration,High,Resolved,L1 Support,Agent_03,0.8,8,5
+INC0116,26-08-2026 22:19,27-08-2026 00:43,Payroll,Data Issue,Medium,Resolved,Application Support,Agent_04,2.4,24,1
+INC0117,01-05-2026 17:08,03-05-2026 10:08,Inventory System,Data Issue,Medium,Resolved,Infrastructure,Agent_05,41,24,NULL
+INC0118,01-08-2026 20:06,05-08-2026 05:18,HR Portal,Service Request,Low,Closed,L2 Support,Agent_07,81.2,48,3
+INC0119,16-08-2026 14:15,19-08-2026 01:39,Payroll,Access,Low,Resolved,Database Team,Agent_09,59.4,48,5
+INC0120,08-04-2026 03:54,08-04-2026 22:36,Inventory System,Access,Low,Resolved,Application Support,Agent_11,18.7,48,NULL
+INC0121,05-05-2026 04:50,06-05-2026 14:02,Inventory System,Performance,Medium,Resolved,L1 Support,Agent_11,33.2,24,2
+INC0122,17-03-2026 19:00,NULL,Inventory System,Bug,High,Open,L1 Support,Agent_04,NULL,8,2
+INC0123,14-01-2026 04:00,NULL,Payroll,Access,Medium,In Progress,L1 Support,Agent_09,NULL,24,5
+INC0124,27-01-2026 04:47,27-01-2026 07:59,Payroll,Integration,Medium,Resolved,Infrastructure,Agent_04,3.2,24,4
+INC0125,20-08-2026 16:14,23-08-2026 12:02,Inventory System,Bug,Low,Resolved,Database Team,Agent_01,67.8,48,NULL
+INC0126,01-02-2026 15:54,NULL,CRM,Access,Medium,In Progress,Application Support,Agent_11,NULL,24,4
+INC0127,17-03-2026 02:08,17-03-2026 10:14,CRM,Integration,High,Closed,Infrastructure,Agent_10,8.1,8,3
+INC0128,21-08-2026 16:38,NULL,Inventory System,Service Request,Medium,In Progress,L1 Support,Agent_14,NULL,24,1
+INC0129,20-08-2026 07:26,21-08-2026 01:44,Payroll,Data Issue,Medium,Resolved,L2 Support,Agent_09,18.3,24,1
+INC0130,11-07-2026 04:43,14-07-2026 04:37,CRM,Access,Low,Resolved,L2 Support,Agent_05,71.9,48,1
+INC0131,12-10-2026 01:37,14-10-2026 11:43,Payroll,Service Request,Low,Closed,Database Team,Agent_02,58.1,48,4
+INC0132,28-05-2026 19:19,29-05-2026 04:55,CRM,Performance,Medium,Closed,Application Support,Agent_12,9.6,24,NULL
+INC0133,12-10-2026 11:07,13-10-2026 22:07,Inventory System,Integration,Medium,Closed,Infrastructure,Agent_01,35,24,5
+INC0134,17-05-2026 00:11,NULL,Payroll,Access,High,In Progress,L1 Support,Agent_05,NULL,8,3
+INC0135,17-10-2026 21:25,NULL,HR Portal,Service Request,Critical,In Progress,Infrastructure,Agent_07,NULL,4,1
+INC0136,12-07-2026 13:29,13-07-2026 20:47,Inventory System,Access,Medium,Resolved,Application Support,Agent_05,31.3,24,5
+INC0137,22-03-2026 19:03,23-03-2026 23:51,Inventory System,Data Issue,Medium,Resolved,Database Team,Agent_09,28.8,24,4
+INC0138,21-04-2026 16:07,22-04-2026 21:37,CRM,Integration,Medium,Resolved,L2 Support,Agent_02,29.5,24,5
+INC0139,23-04-2026 12:38,23-04-2026 19:26,Payroll,Bug,Critical,Resolved,L2 Support,Agent_04,6.8,4,2
+INC0140,04-01-2026 15:47,05-01-2026 14:59,Inventory System,Integration,Medium,Resolved,L2 Support,Agent_03,23.2,24,2
+INC0141,23-07-2026 23:02,24-07-2026 02:50,Inventory System,Data Issue,Medium,Resolved,Infrastructure,Agent_13,3.8,24,3
+INC0142,02-08-2026 09:07,NULL,Inventory System,Data Issue,Medium,Open,L2 Support,Agent_03,NULL,24,2
+INC0143,12-08-2026 03:15,12-08-2026 07:09,Payroll,Performance,Medium,Resolved,L2 Support,Agent_06,3.9,24,3
+INC0144,09-02-2026 16:40,10-02-2026 05:46,Payroll,Service Request,High,Closed,L1 Support,Agent_08,13.1,8,3
+INC0145,22-02-2026 04:16,22-02-2026 15:22,HR Portal,Performance,High,Closed,Database Team,Agent_15,11.1,8,NULL
+INC0146,16-10-2026 18:28,NULL,Inventory System,Bug,MEDIUM,Open,L2 Support,Agent_05,NULL,24,NULL
+INC0147,14-08-2026 02:30,14-08-2026 14:42,Payroll,Integration,Medium,Resolved,Application Support,Agent_10,12.2,24,1
+INC0148,25-08-2026 14:02,NULL,HR Portal,Integration,Critical,In Progress,Infrastructure,Agent_17,NULL,4,1
+INC0149,16-07-2026 14:37,NULL,CRM,Integration,Medium,In Progress,L1 Support,Agent_11,NULL,24,1
+INC0150,01-09-2026 16:09,04-09-2026 14:21,HR Portal,Integration,Low,Resolved,L1 Support,Agent_02,70.2,48,3
+INC0151,07-05-2026 22:28,10-05-2026 03:22,Payroll,Bug,Low,Closed,Database Team,Agent_14,52.9,48,3
+INC0152,23-06-2026 21:38,24-06-2026 00:20,HR Portal,Integration,Critical,Closed,Database Team,Agent_10,2.7,4,3
+INC0153,10-05-2026 23:54,NULL,Payroll,Access,Medium,Open,Infrastructure,Agent_05,NULL,24,2
+INC0154,29-06-2026 09:41,30-06-2026 11:35,Payroll,Integration,Medium,Resolved,Database Team,Agent_11,25.9,24,1
+INC0155,07-03-2026 21:44,NULL,Inventory System,Access,Low,In Progress,Database Team,Agent_17,NULL,48,NULL
+INC0156,05-07-2026 00:23,NULL,CRM,Performance,High,Open,L1 Support,Agent_05,NULL,8,3
+INC0157,21-03-2026 02:18,23-03-2026 21:00,Inventory System,Access,Low,Resolved,L2 Support,Agent_20,66.7,48,NULL
+INC0158,09-03-2026 19:24,10-03-2026 05:30,Finance App,Service Request,High,Resolved,Database Team,Agent_02,10.1,8,5
+INC0159,30-07-2026 11:43,NULL,Payroll,Service Request,Medium,Open,Database Team,Agent_08,NULL,24,5
+INC0160,01-10-2026 07:19,NULL,Payroll,Service Request,Low,In Progress,Infrastructure,Agent_15,NULL,48,2
+INC0161,25-08-2026 09:49,27-08-2026 03:37,Inventory System,Performance,Medium,Closed,L2 Support,Agent_02,41.8,24,2
+INC0162,04-09-2026 11:35,NULL,HR Portal,Bug,Low,In Progress,Application Support,Agent_06,NULL,48,5
+INC0163,20-05-2026 14:57,NULL,Finance App,Data Issue,Medium,In Progress,L2 Support,Agent_01,NULL,24,1
+INC0164,01-08-2026 01:25,02-08-2026 20:25,Finance App,Access,Medium,Resolved,L2 Support,Agent_04,43,24,3
+INC0165,21-06-2026 04:08,NULL,Finance App,Service Request,Critical,Open,Database Team,Agent_15,NULL,4,4
+INC0166,03-01-2026 02:01,NULL,Inventory System,Integration,High,In Progress,Database Team,Agent_04,NULL,8,5
+INC0167,28-05-2026 07:19,28-05-2026 16:43,CRM,Access,High,Resolved,Application Support,Agent_16,9.4,8,5
+INC0168,02-10-2026 00:40,02-10-2026 07:16,HR Portal,Integration,Medium,Resolved,L2 Support,Agent_08,6.6,24,4
+INC0169,20-10-2026 13:11,22-10-2026 07:17,Inventory System,Integration,Medium,Resolved,Infrastructure,Agent_17,42.1,24,1
+INC0170,11-10-2026 00:24,12-10-2026 10:06,Payroll,Service Request,Low,Resolved,Application Support,Agent_12,33.7,48,3
+INC0171,04-02-2026 11:15,05-02-2026 20:39,Payroll,Performance,Medium,Closed,Application Support,Agent_12,33.4,24,NULL
+INC0172,07-10-2026 10:52,NULL,CRM,Service Request,Medium,In Progress,Database Team,Agent_06,NULL,24,NULL
+INC0173,11-03-2026 02:45,11-03-2026 15:45,Finance App,Access,Medium,Resolved,L2 Support,Agent_10,13,24,1
+INC0174,21-09-2026 12:52,22-09-2026 21:34,Payroll,Bug,Medium,Resolved,Application Support,Agent_11,32.7,24,2
+INC0175,20-05-2026 03:51,NULL,CRM,Data Issue,Medium,Open,L2 Support,Agent_06,NULL,24,NULL
+INC0176,12-09-2026 22:31,NULL,HR Portal,Service Request,Medium,In Progress,Database Team,Agent_03,NULL,24,3
+INC0177,09-08-2026 19:52,09-08-2026 21:46,Payroll,Bug,High,Resolved,Database Team,Agent_20,1.9,8,3
+INC0178,07-08-2026 05:44,08-08-2026 13:14,inventory system,Data Issue,Medium,Resolved,L2 Support,Agent_02,31.5,24,3
+INC0179,08-02-2026 21:40,10-02-2026 06:10,HR Portal,Performance,Medium,Closed,Infrastructure,Agent_15,32.5,24,2
+INC0180,18-01-2026 04:04,18-01-2026 09:34,HR Portal,Integration,High,Closed,L1 Support,Agent_15,5.5,8,5
+INC0181,09-07-2026 11:28,10-07-2026 10:34,Payroll,Service Request,Medium,Closed,L2 Support,Agent_08,23.1,24,4
+INC0182,28-02-2026 00:47,28-02-2026 13:59,Payroll,Bug,High,Closed,Database Team,Agent_07,13.2,8,1
+INC0183,27-05-2026 22:58,28-05-2026 11:10,CRM,Performance,Low,Resolved,Database Team,Agent_03,12.2,48,1
+INC0184,13-06-2026 21:22,14-06-2026 10:16,Finance App,Service Request,Medium,Closed,L1 Support,Agent_12,12.9,24,3
+INC0185,18-09-2026 07:07,NULL,CRM,Access,Low,In Progress,L2 Support,Agent_18,NULL,48,2
+INC0186,21-10-2026 11:29,23-10-2026 16:35,HR Portal,Bug,Low,Closed,Database Team,Agent_16,53.1,48,1
+INC0187,27-09-2026 13:49,27-09-2026 19:43,HR Portal,Data Issue,Medium,Closed,Database Team,Agent_17,5.9,24,3
+INC0188,26-06-2026 04:56,28-06-2026 07:56,CRM,Integration,Low,Closed,Application Support,Agent_04,51,48,2
+INC0189,23-09-2026 04:19,23-09-2026 14:43,Inventory System,Bug,High,Resolved,Application Support,Agent_09,10.4,8,3
+INC0190,11-04-2026 20:35,12-04-2026 05:35,Inventory System,Service Request,High,Closed,L1 Support,Agent_19,9,8,1
+INC0191,25-10-2026 04:10,NULL,Payroll,Integration,Medium,In Progress,Application Support,Agent_01,NULL,24,5
+INC0192,11-02-2026 01:41,11-02-2026 11:11,CRM,Integration,Medium,Resolved,Application Support,Agent_16,9.5,24,5
+INC0193,07-10-2026 09:41,10-10-2026 07:17,CRM,Bug,Low,Closed,Database Team,Agent_03,69.6,48,NULL
+INC0194,31-01-2026 05:28,31-01-2026 20:28,Payroll,Service Request,Medium,Resolved,L2 Support,Agent_12,15,24,2
+INC0195,24-07-2026 04:48,24-07-2026 18:54,HR Portal,Bug,Medium,Closed,Database Team,Agent_08,14.1,24,4
+INC0196,14-03-2026 03:03,14-03-2026 12:09,Finance App,Bug,High,Resolved,Infrastructure,Agent_11,9.1,8,2
+INC0197,08-04-2026 05:31,11-04-2026 09:31,HR Portal,Access,Low,Resolved,Database Team,Agent_17,76,48,4
+INC0198,23-08-2026 07:13,23-08-2026 19:43,CRM,Bug,Medium,Resolved,Infrastructure,Agent_01,12.5,24,5
+INC0199,25-02-2026 13:08,NULL,Payroll,Access,Low,In Progress,Database Team,Agent_02,NULL,48,4
+INC0200,19-10-2026 17:12,20-10-2026 10:12,Inventory System,Bug,Medium,resolved,Infrastructure,Agent_20,17,24,4
+INC0201,02-03-2026 04:06,NULL,Inventory System,Bug,Medium,In Progress,L1 Support,Agent_07,NULL,24,3
+INC0202,18-09-2026 12:32,18-09-2026 17:50,Inventory System,Data Issue,Critical,Resolved,L1 Support,Agent_20,5.3,4,4
+INC0203,21-09-2026 04:20,22-09-2026 14:38,Payroll,Integration,Low,Resolved,L2 Support,Agent_17,34.3,48,5
+INC0204,18-09-2026 17:31,20-09-2026 04:49,Payroll,Service Request,Medium,Resolved,Application Support,Agent_14,35.3,24,3
+INC0205,26-10-2026 09:50,NULL,HR Portal,Integration,Low,Open,Database Team,Agent_09,NULL,48,NULL
+INC0206,24-10-2026 18:14,25-10-2026 02:02,Inventory System,Data Issue,Medium,Closed,L1 Support,Agent_08,7.8,24,NULL
+INC0207,17-01-2026 18:44,17-01-2026 23:38,CRM,Service Request,High,Resolved,L1 Support,Agent_14,4.9,8,2
+INC0208,14-09-2026 19:58,NULL,HR Portal,Service Request,Medium,In Progress,L1 Support,Agent_17,NULL,24,NULL
+INC0209,17-04-2026 17:20,19-04-2026 02:14,CRM,Integration,Low,Resolved,L2 Support,Agent_18,32.9,48,2
+INC0210,01-07-2026 21:49,NULL,Payroll,Integration,Low,In Progress,Database Team,Agent_07,NULL,48,NULL
+INC0211,07-05-2026 08:35,NULL,Payroll,Service Request,High,Open,L1 Support,Agent_16,NULL,8,3
+INC0212,12-06-2026 15:22,NULL,Payroll,Bug,Medium,Open,Application Support,Agent_19,NULL,24,NULL
+INC0213,06-10-2026 12:57,NULL,Payroll,Access,Low,In Progress,L2 Support,Agent_03,NULL,48,2
+INC0214,27-06-2026 14:41,27-06-2026 17:59,Payroll,Integration,High,Resolved,L2 Support,Agent_05,3.3,8,5
+INC0215,25-02-2026 19:47,27-02-2026 00:53,Finance App,Service Request,Medium,Resolved,L1 Support,Agent_02,29.1,24,5
+INC0216,21-02-2026 13:21,22-02-2026 22:45,Inventory System,Performance,Medium,Resolved,Database Team,Agent_16,33.4,24,1
+INC0217,02-09-2026 20:12,03-09-2026 08:54,HR Portal,Service Request,Medium,Resolved,Infrastructure,Agent_08,12.7,24,1
+INC0218,01-10-2026 23:46,05-10-2026 07:28,Finance App,Access,Low,Resolved,Database Team,Agent_16,79.7,48,4
+INC0219,06-04-2026 23:55,NULL,Payroll,Integration,Low,Open,Infrastructure,Agent_04,NULL,48,1
+INC0220,21-06-2026 09:29,23-06-2026 04:23,Inventory System,Data Issue,Low,Closed,L2 Support,Agent_07,42.9,48,2
+INC0221,27-02-2026 10:10,28-02-2026 17:22,Payroll,Bug,Medium,Closed,Infrastructure,Agent_07,31.2,24,1
+INC0222,31-03-2026 19:54,01-04-2026 14:42,HR Portal,Data Issue,Medium,Resolved,Application Support,Unassigned,18.8,24,3
+INC0223,13-03-2026 15:20,15-03-2026 00:44,Payroll,Bug,Low,Resolved,L2 Support,Agent_19,33.4,48,4
+INC0224,21-10-2026 00:16,NULL,HR Portal,Data Issue,Medium,In Progress,L2 Support,Agent_06,NULL,24,1
+INC0225,27-07-2026 21:32,NULL,HR Portal,Service Request,Low,Open,L2 Support,Agent_12,NULL,48,3
+INC0226,24-04-2026 07:08,26-04-2026 01:50,CRM,Service Request,Medium,Resolved,Infrastructure,Agent_16,42.7,24,3
+INC0227,03-10-2026 21:52,04-10-2026 08:52,Inventory System,Data Issue,High,Resolved,Infrastructure,Agent_12,11,8,1
+INC0228,09-02-2026 18:07,09-02-2026 22:01,Inventory System,Performance,Critical,Closed,L1 Support,Agent_11,3.9,4,5
+INC0229,24-09-2026 14:07,NULL,HR Portal,Integration,Medium,In Progress,Database Team,Agent_02,NULL,24,4
+INC0230,21-08-2026 04:32,22-08-2026 04:56,Payroll,Service Request,Medium,Closed,Application Support,Agent_13,24.4,24,NULL
+INC0231,11-05-2026 00:47,11-05-2026 07:11,HR Portal,Integration,High,Resolved,Application Support,Agent_03,6.4,8,NULL
+INC0232,30-08-2026 01:18,NULL,CRM,Bug,Medium,In Progress,Database Team,Agent_15,NULL,24,NULL
+INC0233,13-07-2026 12:05,14-07-2026 11:35,Payroll,Access,Medium,Closed,L1 Support,Agent_18,23.5,24,NULL
+INC0234,21-07-2026 16:08,21-07-2026 16:44,Payroll,Data Issue,Medium,Resolved,Infrastructure,Agent_14,0.6,24,1
+INC0235,30-09-2026 12:52,30-09-2026 15:34,HR Portal,Access,High,Resolved,Database Team,Agent_20,2.7,8,2
+INC0236,09-01-2026 07:13,09-01-2026 10:43,HR Portal,Performance,Critical,Closed,Application Support,Agent_13,3.5,4,NULL
+INC0237,13-08-2026 07:34,NULL,Finance App,Integration,High,Open,L2 Support,Agent_08,NULL,8,1
+INC0238,22-10-2026 10:36,23-10-2026 00:48,Finance App,Service Request,Medium,Closed,Infrastructure,Agent_08,14.2,24,3
+INC0239,31-07-2026 09:17,NULL,Finance App,Service Request,Critical,Open,Database Team,Agent_18,NULL,4,NULL
+INC0240,11-09-2026 01:22,13-09-2026 21:22,CRM,Data Issue,Low,Closed,L1 Support,Agent_10,68,48,3
+INC0241,12-07-2026 05:48,12-07-2026 15:54,Finance App,Data Issue,Medium,Resolved,Application Support,Agent_18,10.1,24,NULL
+INC0242,31-07-2026 13:35,01-08-2026 00:59,HR Portal,Data Issue,Medium,Resolved,L2 Support,Agent_03,11.4,24,3
+INC0243,02-10-2026 23:53,03-10-2026 09:47,HR Portal,Access,High,Resolved,L1 Support,Agent_19,9.9,8,5
+INC0244,14-10-2026 06:30,NULL,HR Portal,Performance,High,Open,L1 Support,Agent_04,NULL,8,3
+INC0245,03-09-2026 07:44,04-09-2026 23:20,Payroll,Bug,Medium,Resolved,Database Team,Agent_15,39.6,24,5
+INC0246,01-10-2026 20:22,02-10-2026 09:10,HR Portal,Service Request,High,Resolved,Database Team,Agent_11,12.8,8,4
+INC0247,15-04-2026 11:20,15-04-2026 21:14,HR Portal,Bug,Medium,Closed,Infrastructure,Agent_19,9.9,24,2
+INC0248,24-10-2026 23:26,25-10-2026 03:08,Finance App,Data Issue,High,Resolved,Infrastructure,Agent_11,3.7,8,5
+INC0249,12-05-2026 15:46,12-05-2026 23:28,Finance App,Performance,Medium,Closed,Infrastructure,Agent_16,7.7,24,3
+INC0250,05-04-2026 17:41,08-04-2026 18:17,HR Portal,Access,Low,Closed,Database Team,Agent_05,72.6,48,1
+INC0251,29-04-2026 02:45,29-04-2026 09:33,Inventory System,Service Request,High,Resolved,Infrastructure,Agent_16,6.8,8,1
+INC0252,07-09-2026 00:00,07-09-2026 01:12,Payroll,Integration,Medium,Resolved,L2 Support,Agent_01,1.2,24,NULL
+INC0253,15-09-2026 22:43,NULL,HR Portal,Access,Medium,Open,Infrastructure,Agent_05,NULL,24,2
+INC0254,04-05-2026 06:39,NULL,CRM,Access,Medium,In Progress,L2 Support,Agent_13,NULL,24,3
+INC0255,24-08-2026 18:15,27-08-2026 05:33,HR Portal,Access,Low,Resolved,Database Team,Agent_13,59.3,48,1
+INC0256,13-07-2026 17:30,13-07-2026 19:06,CRM,Service Request,Critical,Resolved,L2 Support,Agent_19,1.6,4,4
+INC0257,18-02-2026 16:58,18-02-2026 23:16,CRM,Bug,Critical,Resolved,Application Support,Agent_03,6.3,4,5
+INC0258,24-05-2026 17:36,26-05-2026 06:24,Finance App,Integration,Medium,Resolved,L1 Support,Agent_13,36.8,24,1
+INC0259,09-02-2026 09:10,10-02-2026 21:58,Inventory System,Bug,Medium,Closed,Database Team,Agent_05,36.8,24,NULL
+INC0260,10-02-2026 16:47,12-02-2026 06:47,Payroll,Integration,Low,Resolved,Infrastructure,Agent_20,38,48,1
+INC0261,23-07-2026 10:01,NULL,CRM,Performance,Medium,In Progress,L2 Support,Agent_18,NULL,24,4
+INC0262,12-07-2026 13:11,12-07-2026 17:23,Payroll,Performance,Medium,Closed,Application Support,Agent_03,4.2,24,5
+INC0263,18-05-2026 04:24,19-05-2026 12:30,Payroll,Access,Medium,Closed,Application Support,Agent_01,32.1,24,3
+INC0264,07-06-2026 14:23,07-06-2026 18:35,CRM,Integration,Medium,Resolved,Infrastructure,Agent_17,4.2,24,4
+INC0265,28-07-2026 03:01,28-07-2026 11:49,CRM,Access,High,Closed,L2 Support,Agent_14,8.8,8,3
+INC0266,18-07-2026 02:46,NULL,Inventory System,Integration,Low,Open,L1 Support,Agent_13,NULL,48,2
+INC0267,28-03-2026 04:17,28-03-2026 05:41,Payroll,Data Issue,High,Closed,L2 Support,Agent_16,1.4,8,4
+INC0268,09-02-2026 11:16,NULL,Inventory System,Integration,Low,In Progress,L1 Support,Agent_15,NULL,48,4
+INC0269,24-02-2026 04:19,24-02-2026 10:25,Payroll,Data Issue,Critical,Resolved,L2 Support,Agent_14,6.1,4,4
+INC0270,11-03-2026 09:20,NULL,Payroll,Performance,Medium,In Progress,Database Team,Agent_11,NULL,24,4
+INC0271,30-05-2026 23:44,NULL,Payroll,Data Issue,Medium,Open,L2 Support,Agent_13,NULL,24,2
+INC0272,06-07-2026 03:59,07-07-2026 03:47,Inventory System,Access,Medium,Closed,Database Team,Agent_07,23.8,24,NULL
+INC0273,13-08-2026 09:53,NULL,CRM,Performance,Medium,In Progress,L2 Support,Agent_08,NULL,24,4
+INC0274,10-05-2026 21:09,NULL,CRM,Integration,Medium,In Progress,Database Team,Agent_19,NULL,24,1
+INC0275,25-07-2026 17:32,NULL,Inventory System,Access,Low,Open,L2 Support,Agent_18,NULL,48,4
+INC0276,13-02-2026 03:49,13-02-2026 06:37,HR Portal,Integration,High,Closed,Database Team,Agent_11,2.8,8,5
+INC0277,09-08-2026 03:00,09-08-2026 13:54,Inventory System,Service Request,High,Resolved,Infrastructure,Agent_08,10.9,8,5
+INC0278,17-08-2026 11:25,18-08-2026 17:25,Payroll,Access,Medium,Closed,Database Team,Agent_04,30,24,2
+INC0279,01-06-2026 13:58,04-06-2026 23:16,Payroll,Bug,Low,Resolved,L2 Support,Agent_15,81.3,48,2
+INC0280,16-04-2026 16:30,17-04-2026 23:48,Payroll,Access,Medium,Resolved,L2 Support,Agent_02,31.3,24,4
+INC0281,28-02-2026 00:54,01-03-2026 11:36,Finance App,Integration,Medium,Resolved,L1 Support,Agent_18,34.7,24,NULL
+INC0282,23-03-2026 10:35,24-03-2026 21:11,Finance App,Performance,Medium,Resolved,Database Team,Agent_13,34.6,24,NULL
+INC0283,15-01-2026 23:39,17-01-2026 13:03,Finance App,Performance,Low,Resolved,L2 Support,Agent_03,37.4,48,1
+INC0284,23-10-2026 03:51,24-10-2026 08:21,HR Portal,Bug,Low,Resolved,Database Team,Agent_17,28.5,48,4
+INC0285,10-06-2026 19:24,11-06-2026 10:48,Inventory System,Performance,Medium,Closed,L2 Support,Agent_20,15.4,24,4
+INC0286,13-02-2026 21:08,13-02-2026 23:14,Finance App,Integration,High,Resolved,Database Team,Agent_14,2.1,8,3
+INC0287,12-03-2026 18:24,13-03-2026 17:48,Finance App,Integration,Medium,Closed,L1 Support,Agent_16,23.4,24,NULL
+INC0288,28-05-2026 04:11,28-05-2026 05:23,HR Portal,Data Issue,High,Resolved,L1 Support,Agent_07,1.2,8,3
+INC0289,16-07-2026 17:32,17-07-2026 15:02,CRM,Data Issue,Medium,Resolved,L1 Support,Agent_03,21.5,24,NULL
+INC0290,17-10-2026 00:50,17-10-2026 13:02,Payroll,Performance,Medium,Resolved,Database Team,Agent_19,12.2,24,5
+INC0291,11-09-2026 17:32,12-09-2026 04:50,Inventory System,Access,HIGH,Resolved,Database Team,Agent_18,11.3,8,3
+INC0292,22-04-2026 13:06,23-04-2026 00:12,CRM,Bug,Medium,Closed,L2 Support,Agent_03,11.1,24,1
+INC0293,13-08-2026 03:49,15-08-2026 19:43,Payroll,Service Request,Low,Resolved,Infrastructure,Agent_14,63.9,48,NULL
+INC0294,26-03-2026 19:08,NULL,Inventory System,Bug,Low,In Progress,Infrastructure,Agent_09,NULL,48,1
+INC0295,03-10-2026 05:20,05-10-2026 07:02,HR Portal,Performance,Low,Resolved,Database Team,Agent_02,49.7,48,5
+INC0296,22-05-2026 20:08,23-05-2026 02:50,Finance App,Service Request,Medium,Resolved,Database Team,Agent_16,6.7,24,3
+INC0297,14-03-2026 18:40,15-03-2026 01:28,HR Portal,Data Issue,High,Resolved,Infrastructure,Agent_09,6.8,8,NULL
+INC0298,08-07-2026 14:31,09-07-2026 01:49,HR Portal,Service Request,High,Resolved,Database Team,Agent_12,11.3,8,NULL
+INC0299,02-02-2026 17:25,02-02-2026 20:49,Payroll,Bug,High,Resolved,L2 Support,Agent_18,3.4,8,3
+INC0300,23-10-2026 04:36,NULL,HR Portal,Access,Low,In Progress,Application Support,Agent_15,NULL,48,NULL
+INC0301,09-01-2026 03:59,09-01-2026 04:35,Finance App,Service Request,Low,Resolved,L1 Support,Agent_10,0.6,48,4
+INC0302,23-03-2026 08:05,24-03-2026 00:29,Finance App,Access,Medium,Resolved,Database Team,Agent_10,16.4,24,NULL
+INC0303,30-04-2026 13:41,30-04-2026 17:11,Finance App,Integration,High,Resolved,L1 Support,Agent_17,3.5,8,1
+INC0304,16-08-2026 00:00,NULL,Finance App,Data Issue,Medium,In Progress,Application Support,Agent_08,NULL,24,4
+INC0305,16-07-2026 02:46,17-07-2026 10:52,Finance App,Data Issue,Low,Resolved,L1 Support,Agent_05,32.1,48,3
+INC0306,05-02-2026 16:36,05-02-2026 20:00,Finance App,Service Request,Critical,Closed,L1 Support,Agent_14,3.4,4,NULL
+INC0307,15-08-2026 06:05,15-08-2026 17:11,CRM,Bug,Low,Resolved,Database Team,Agent_11,11.1,48,NULL
+INC0308,13-03-2026 07:17,14-03-2026 09:29,Inventory System,Bug,Medium,Resolved,Application Support,Agent_10,26.2,24,NULL
+INC0309,16-04-2026 16:38,NULL,HR Portal,Performance,Medium,In Progress,Database Team,Agent_13,NULL,24,3
+INC0310,27-02-2026 07:31,28-02-2026 21:55,Payroll,Bug,Medium,Resolved,L1 Support,Agent_13,38.4,24,1
+INC0311,19-10-2026 13:23,20-10-2026 09:59,HR Portal,Integration,Medium,Resolved,Application Support,Agent_01,20.6,24,1
+INC0312,15-05-2026 06:02,NULL,Inventory System,Bug,Low,Open,Infrastructure,Agent_14,NULL,48,4
+INC0313,05-08-2026 22:25,06-08-2026 07:31,HR Portal,Bug,High,Closed,Application Support,Agent_17,9.1,8,3
+INC0314,15-04-2026 04:34,15-04-2026 15:40,HR Portal,Bug,High,Closed,Database Team,Agent_08,11.1,8,NULL
+INC0315,30-01-2026 07:05,01-02-2026 12:11,Payroll,Service Request,Low,Resolved,L1 Support,Agent_04,53.1,48,1
+INC0316,07-01-2026 22:08,09-01-2026 15:20,Inventory System,Service Request,Medium,Resolved,L2 Support,Agent_06,41.2,24,5
+INC0317,10-07-2026 04:47,13-07-2026 09:23,Payroll,Data Issue,Low,Resolved,L2 Support,Agent_17,76.6,48,1
+INC0318,02-02-2026 08:45,04-02-2026 03:51,Payroll,Access,Low,Closed,Database Team,Agent_19,43.1,48,5
+INC0319,27-03-2026 11:10,27-03-2026 19:40,HR Portal,Performance,High,Resolved,Infrastructure,Agent_01,8.5,8,NULL
+INC0320,23-01-2026 00:15,23-01-2026 06:57,HR Portal,Integration,Critical,Resolved,Database Team,Agent_08,6.7,4,2
+INC0321,14-06-2026 07:26,17-06-2026 06:56,Payroll,Access,Low,Resolved,Infrastructure,Agent_02,71.5,48,5
+INC0322,02-04-2026 07:51,03-04-2026 01:27,Payroll,Bug,Medium,Resolved,L2 Support,Agent_03,17.6,24,4
+INC0323,11-10-2026 14:00,13-10-2026 00:00,Inventory System,Performance,Medium,Resolved,Database Team,Agent_12,34,24,NULL
+INC0324,10-09-2026 06:46,NULL,Finance App,Access,Low,In Progress,Database Team,Agent_01,NULL,48,2
+INC0325,30-04-2026 17:22,NULL,Payroll,Access,Medium,In Progress,Database Team,Agent_10,NULL,24,1
+INC0326,23-02-2026 06:33,26-02-2026 17:39,Payroll,Access,Low,Resolved,Application Support,Agent_08,83.1,48,2
+INC0327,24-09-2026 13:44,27-09-2026 06:26,HR Portal,Integration,Low,Resolved,L1 Support,Agent_13,64.7,48,5
+INC0328,08-02-2026 18:36,08-02-2026 20:00,Payroll,Bug,Critical,Closed,Database Team,Agent_11,1.4,4,3
+INC0329,12-06-2026 14:17,NULL,Inventory System,Access,High,Open,L1 Support,Agent_04,NULL,8,2
+INC0330,26-03-2026 14:29,26-03-2026 19:59,CRM,Bug,High,Resolved,Database Team,Agent_09,5.5,8,2
+INC0331,03-03-2026 02:10,05-03-2026 15:10,HR Portal,Performance,Low,Resolved,L2 Support,Agent_05,61,48,5
+INC0332,16-02-2026 22:15,17-02-2026 02:57,Payroll,Performance,Low,Resolved,Application Support,Agent_13,4.7,48,3
+INC0333,20-08-2026 17:47,20-08-2026 22:41,HR Portal,Access,Medium,Resolved,Application Support,Agent_08,4.9,24,2
+INC0334,08-03-2026 06:52,NULL,HR Portal,Integration,Medium,In Progress,Infrastructure,Agent_09,NULL,24,NULL
+INC0335,08-02-2026 00:04,08-02-2026 11:46,Payroll,Access,High,Closed,Application Support,Agent_15,11.7,8,1
+INC0336,26-01-2026 05:59,NULL,CRM,Access,Medium,In Progress,Database Team,Agent_14,NULL,24,4
+INC0337,30-03-2026 11:13,01-04-2026 02:01,HR Portal,Integration,Low,Resolved,Infrastructure,Agent_20,38.8,48,2
+INC0338,06-05-2026 20:18,NULL,HR Portal,Access,Medium,Open,L2 Support,Agent_13,NULL,24,4
+INC0339,12-03-2026 13:12,NULL,Inventory System,Access,Medium,In Progress,Database Team,Agent_12,NULL,24,2
+INC0340,03-09-2026 17:50,NULL,Payroll,Data Issue,Medium,Open,L2 Support,Agent_06,NULL,24,5
+INC0341,14-01-2026 10:38,NULL,HR Portal,Data Issue,High,Open,Infrastructure,Agent_12,NULL,8,3
+INC0342,27-10-2026 07:10,27-10-2026 11:22,HR Portal,Performance,High,Closed,Infrastructure,Agent_13,4.2,8,NULL
+INC0343,01-07-2026 05:11,01-07-2026 15:59,Inventory System,Access,High,Resolved,L2 Support,Agent_19,10.8,8,3
+INC0344,16-10-2026 04:36,NULL,Inventory System,Bug,Low,In Progress,L1 Support,Agent_16,NULL,48,4
+INC0345,20-01-2026 02:03,20-01-2026 09:51,Payroll,Integration,High,Resolved,L1 Support,Agent_05,7.8,8,1
+INC0346,24-06-2026 22:11,NULL,HR Portal,Access,Low,In Progress,L1 Support,Agent_19,NULL,48,3
+INC0347,14-03-2026 03:54,14-03-2026 07:30,CRM,Integration,Medium,Resolved,Application Support,Agent_11,3.6,24,NULL
+INC0348,04-06-2026 10:08,NULL,CRM,Service Request,Low,In Progress,L2 Support,Agent_06,NULL,48,4
+INC0349,15-10-2026 22:56,NULL,Inventory System,Performance,Low,In Progress,Database Team,Agent_10,NULL,48,2
+INC0350,31-05-2026 04:11,NULL,CRM,Integration,Medium,Open,Application Support,Agent_06,NULL,24,5
+INC0351,12-06-2026 19:14,13-06-2026 16:56,HR Portal,Performance,Medium,Resolved,L2 Support,Agent_11,21.7,24,3
+INC0352,27-03-2026 20:56,NULL,Payroll,Data Issue,Low,In Progress,Application Support,Agent_09,NULL,48,NULL
+INC0353,18-04-2026 07:44,18-04-2026 08:56,HR Portal,Data Issue,Critical,Resolved,Database Team,Agent_14,1.2,4,1
+INC0354,27-03-2026 13:31,28-03-2026 22:13,Inventory System,Service Request,Low,Resolved,L1 Support,Agent_06,32.7,48,4
+INC0355,20-08-2026 02:51,21-08-2026 06:45,HR Portal,Bug,Low,Resolved,L1 Support,Agent_13,27.9,48,1
+INC0356,24-03-2026 23:04,NULL,Payroll,Integration,Medium,Open,Infrastructure,Agent_16,NULL,24,1
+INC0357,16-01-2026 13:41,NULL,HR Portal,Access,High,Open,L2 Support,Agent_07,NULL,8,2
+INC0358,08-04-2026 13:44,NULL,Payroll,Service Request,Medium,Open,L2 Support,Agent_10,NULL,24,5
+INC0359,02-05-2026 03:03,03-05-2026 00:33,Payroll,Access,Medium,Closed,Database Team,Agent_03,21.5,24,1
+INC0360,31-05-2026 21:40,31-05-2026 23:16,Payroll,Access,Medium,Resolved,Database Team,Agent_04,1.6,24,2
+INC0361,07-06-2026 12:30,07-06-2026 16:54,CRM,Performance,Medium,Closed,L2 Support,Agent_13,4.4,24,5
+INC0362,09-07-2026 05:28,09-07-2026 07:46,Inventory System,Access,Critical,Resolved,L1 Support,Agent_04,2.3,4,3
+INC0363,13-02-2026 21:22,16-02-2026 14:52,Inventory System,Access,Low,Resolved,Database Team,Agent_17,65.5,48,2
+INC0364,03-08-2026 17:43,06-08-2026 21:55,Payroll,Access,Low,Resolved,Database Team,Agent_02,76.2,48,4
+INC0365,15-09-2026 18:57,17-09-2026 13:27,HR Portal,Data Issue,Medium,Closed,L1 Support,Agent_06,42.5,24,2
+INC0366,19-04-2026 06:08,19-04-2026 11:14,Finance App,Integration,Critical,Resolved,L2 Support,Agent_11,5.1,4,2
+INC0367,04-02-2026 02:24,05-02-2026 15:30,CRM,Access,Medium,Closed,Infrastructure,Agent_19,37.1,24,5
+INC0368,25-09-2026 13:07,26-09-2026 14:43,HR Portal,Integration,Medium,Resolved,Application Support,Agent_10,25.6,24,1
+INC0369,02-10-2026 11:56,03-10-2026 09:08,CRM,Access,Medium,Resolved,L1 Support,Agent_09,21.2,24,5
+INC0370,26-07-2026 04:39,NULL,CRM,Bug,Medium,In Progress,L1 Support,Agent_02,NULL,24,1
+INC0371,01-09-2026 08:57,02-09-2026 19:21,Payroll,Data Issue,Medium,Resolved,Application Support,Agent_08,34.4,24,3
+INC0372,10-03-2026 09:47,NULL,CRM,Integration,Medium,In Progress,Application Support,Agent_07,NULL,24,3
+INC0373,15-08-2026 06:58,NULL,Payroll,Access,Low,In Progress,Infrastructure,Agent_06,NULL,48,5
+INC0374,03-02-2026 09:45,04-02-2026 22:39,HR Portal,Performance,Medium,Resolved,L1 Support,Agent_07,36.9,24,5
+INC0375,30-01-2026 07:02,NULL,Finance App,Bug,Medium,Open,L2 Support,Agent_15,NULL,24,NULL
+INC0376,16-09-2026 12:40,NULL,Payroll,Data Issue,Low,In Progress,Infrastructure,Agent_15,NULL,48,2
+INC0377,01-04-2026 15:37,03-04-2026 03:55,HR Portal,Bug,Medium,Resolved,Application Support,Agent_13,36.3,24,3
+INC0378,26-01-2026 05:54,NULL,Finance App,Service Request,Medium,Open,L1 Support,Agent_09,NULL,24,2
+INC0379,29-07-2026 16:01,NULL,HR Portal,Data Issue,Low,Open,L1 Support,Agent_06,NULL,48,NULL
+INC0380,05-01-2026 07:16,NULL,Payroll,Data Issue,Medium,Open,Database Team,Agent_12,NULL,24,NULL
+INC0381,24-08-2026 08:13,25-08-2026 19:55,Inventory System,Access,Medium,Closed,Application Support,Agent_17,35.7,24,4
+INC0382,11-07-2026 17:41,12-07-2026 23:23,HR Portal,Bug,Medium,Resolved,L2 Support,Agent_11,29.7,24,4
+INC0383,22-05-2026 08:41,NULL,Finance App,Performance,Medium,Open,Infrastructure,Agent_08,NULL,24,3
+INC0384,30-01-2026 19:25,NULL,HR Portal,Service Request,Medium,In Progress,Database Team,Agent_10,NULL,24,NULL
+INC0385,13-05-2026 13:25,14-05-2026 20:07,Finance App,Bug,Medium,Resolved,L1 Support,Agent_18,30.7,24,5
+INC0386,01-09-2026 21:22,NULL,Inventory System,Performance,Medium,In Progress,L2 Support,Agent_04,NULL,24,NULL
+INC0387,30-08-2026 04:47,NULL,Payroll,Service Request,High,In Progress,Application Support,Agent_08,NULL,8,2
+INC0388,01-07-2026 07:47,04-07-2026 12:29,Payroll,Integration,Low,Resolved,L2 Support,Agent_15,76.7,48,3
+INC0389,02-03-2026 15:03,06-03-2026 00:39,CRM,Performance,Low,Closed,Infrastructure,Agent_04,81.6,48,1
+INC0390,15-07-2026 16:19,NULL,Finance App,Performance,Medium,Open,L2 Support,Agent_14,NULL,24,2
+INC0391,19-10-2026 14:09,NULL,CRM,Bug,High,In Progress,L1 Support,Agent_11,NULL,8,1
+INC0392,30-01-2026 00:28,NULL,Inventory System,Performance,High,In Progress,Database Team,Agent_03,NULL,8,2
+INC0393,08-03-2026 19:27,10-03-2026 13:09,HR Portal,Access,Medium,Resolved,Infrastructure,Agent_07,41.7,24,4
+INC0394,11-07-2026 00:57,NULL,HR Portal,Service Request,High,In Progress,Application Support,Agent_08,NULL,8,2
+INC0395,26-04-2026 22:56,27-04-2026 15:50,Payroll,Performance,Medium,Resolved,Application Support,Agent_02,16.9,24,5
+INC0396,02-06-2026 09:29,03-06-2026 00:23,Finance App,Bug,Medium,Closed,Database Team,Agent_12,14.9,24,NULL
+INC0397,07-04-2026 05:58,08-04-2026 02:04,Finance App,Performance,Low,Resolved,Application Support,Agent_19,20.1,48,NULL
+INC0398,16-09-2026 05:07,16-09-2026 07:13,Payroll,Integration,Medium,Closed,Infrastructure,Agent_02,2.1,24,NULL
+INC0399,25-01-2026 21:06,27-01-2026 03:06,CRM,Data Issue,Medium,Resolved,Application Support,Agent_18,30,24,4
+INC0400,10-05-2026 15:44,NULL,HR Portal,Bug,High,In Progress,Database Team,Agent_04,NULL,8,NULL
+INC0401,24-09-2026 08:39,25-09-2026 20:39,Inventory System,Service Request,Medium,Resolved,Infrastructure,Agent_04,36,24,1
+INC0402,25-05-2026 03:50,25-05-2026 07:08,Inventory System,Performance,High,Resolved,L2 Support,Agent_14,3.3,8,3
+INC0403,01-06-2026 05:02,NULL,CRM,Bug,Medium,Open,L1 Support,Agent_01,NULL,24,NULL
+INC0404,07-01-2026 21:05,NULL,CRM,Performance,Low,In Progress,Application Support,Agent_17,NULL,48,NULL
+INC0405,08-02-2026 23:46,09-02-2026 03:28,Payroll,Data Issue,High,Resolved,Application Support,Agent_04,3.7,8,3
+INC0406,31-03-2026 01:54,NULL,CRM,Service Request,High,In Progress,Application Support,Agent_04,NULL,8,3
+INC0407,24-01-2026 00:54,24-01-2026 06:00,Inventory System,Bug,High,Closed,Application Support,Agent_12,5.1,8,4
+INC0408,25-06-2026 05:07,NULL,CRM,Service Request,Medium,Open,Database Team,Agent_14,NULL,24,3
+INC0409,27-03-2026 03:08,28-03-2026 19:50,HR Portal,Data Issue,Medium,Resolved,Infrastructure,Agent_16,40.7,24,2
+INC0410,19-10-2026 21:28,20-10-2026 02:58,Finance App,Data Issue,High,Resolved,Database Team,Agent_04,5.5,8,1
+INC0411,30-07-2026 14:02,30-07-2026 14:38,Inventory System,Service Request,Critical,Closed,Infrastructure,Agent_19,0.6,4,NULL
+INC0412,25-04-2026 21:55,27-04-2026 04:19,CRM,Service Request,Medium,Closed,L1 Support,Agent_16,30.4,24,1
+INC0413,27-06-2026 21:43,29-06-2026 09:31,HR Portal,Access,Medium,Resolved,L1 Support,Agent_17,35.8,24,5
+INC0414,29-08-2026 15:55,NULL,Finance App,Bug,High,In Progress,L2 Support,Agent_02,NULL,8,3
+INC0415,17-09-2026 07:35,17-09-2026 18:05,CRM,Integration,Medium,Resolved,Database Team,Agent_03,10.5,24,4
+INC0416,13-09-2026 14:20,13-09-2026 23:56,CRM,Data Issue,High,Closed,Application Support,Agent_18,9.6,8,1
+INC0417,09-10-2026 00:52,09-10-2026 09:58,Inventory System,Integration,High,Closed,L1 Support,Agent_15,9.1,8,3
+INC0418,24-06-2026 11:52,24-06-2026 15:22,Inventory System,Integration,Critical,Resolved,Database Team,Agent_12,3.5,4,5
+INC0419,20-08-2026 03:06,20-08-2026 18:12,Payroll,Integration,Medium,Resolved,Infrastructure,Agent_12,15.1,24,NULL
+INC0420,24-02-2026 01:57,24-02-2026 12:27,CRM,Access,High,Resolved,L2 Support,Agent_20,10.5,8,NULL
+INC0421,11-04-2026 06:07,12-04-2026 21:55,Payroll,Access,Low,Resolved,Database Team,Agent_02,39.8,48,2
+INC0422,05-03-2026 14:29,NULL,CRM,Access,Medium,Open,Infrastructure,Agent_02,NULL,24,2
+INC0423,11-10-2026 13:53,NULL,Inventory System,Performance,Medium,Open,L1 Support,Agent_04,NULL,24,2
+INC0424,18-07-2026 21:38,20-07-2026 11:44,Inventory System,Service Request,Medium,Resolved,L1 Support,Agent_09,38.1,24,4
+INC0425,23-07-2026 10:18,24-07-2026 04:24,Inventory System,Bug,Medium,Resolved,Infrastructure,Agent_11,18.1,24,NULL
+INC0426,11-10-2026 20:13,12-10-2026 00:43,Finance App,Service Request,High,Closed,L1 Support,Agent_17,4.5,8,3
+INC0427,05-10-2026 22:40,06-10-2026 04:04,Inventory System,Integration,High,Resolved,Database Team,Agent_18,5.4,8,4
+INC0428,27-05-2026 13:51,27-05-2026 16:57,HR Portal,Performance,Critical,Resolved,L2 Support,Agent_06,3.1,4,1
+INC0429,27-05-2026 21:16,28-05-2026 08:40,Inventory System,Access,High,Resolved,L2 Support,Agent_15,11.4,8,2
+INC0430,22-02-2026 19:55,23-02-2026 06:01,Inventory System,Data Issue,Medium,Closed,L1 Support,Agent_17,10.1,24,NULL
+INC0431,28-05-2026 22:42,29-05-2026 02:00,Payroll,Integration,Critical,Resolved,Application Support,Agent_01,3.3,4,NULL
+INC0432,09-05-2026 06:39,NULL,Finance App,Service Request,Low,Open,L2 Support,Agent_19,NULL,48,4
+INC0433,07-10-2026 23:38,NULL,Payroll,Data Issue,High,In Progress,L1 Support,Agent_03,NULL,8,2
+INC0434,06-04-2026 05:47,07-04-2026 00:35,Payroll,Performance,Medium,Resolved,L1 Support,Agent_19,18.8,24,5
+INC0435,11-05-2026 00:21,NULL,Finance App,Bug,Medium,Open,Infrastructure,Agent_02,NULL,24,1
+INC0436,04-06-2026 15:50,06-06-2026 01:50,Inventory System,Performance,Medium,Resolved,L1 Support,Agent_17,34,24,3
+INC0437,04-02-2026 16:10,04-02-2026 20:34,Finance App,Service Request,Medium,Closed,L2 Support,Agent_11,4.4,24,2
+INC0438,04-07-2026 09:13,06-07-2026 02:31,HR Portal,Access,Low,Closed,L2 Support,Agent_15,41.3,48,5
+INC0439,04-05-2026 20:39,05-05-2026 00:33,CRM,Access,Low,Resolved,Database Team,Agent_09,3.9,48,3
+INC0440,04-10-2026 23:18,05-10-2026 05:00,Inventory System,Data Issue,Critical,Closed,Database Team,Agent_02,5.7,4,5
+INC0441,01-06-2026 20:12,01-06-2026 22:00,Inventory System,Access,High,Resolved,Application Support,Agent_07,1.8,8,5
+INC0442,20-04-2026 21:27,23-04-2026 21:09,CRM,Service Request,Low,Resolved,Application Support,Agent_05,71.7,48,NULL
+INC0443,13-01-2026 14:45,13-01-2026 17:33,Inventory System,Access,Medium,Resolved,Infrastructure,Agent_08,2.8,24,3
+INC0444,13-05-2026 13:24,14-05-2026 03:24,HR Portal,Integration,Medium,Resolved,Application Support,Agent_20,14,24,4
+INC0445,02-02-2026 23:37,NULL,Inventory System,Access,Critical,In Progress,L2 Support,Agent_10,NULL,4,3
+INC0446,14-02-2026 09:48,17-02-2026 08:54,CRM,Performance,Low,Resolved,Infrastructure,Agent_08,71.1,48,1
+INC0447,11-03-2026 23:25,NULL,Finance App,Bug,Low,In Progress,L2 Support,Agent_01,NULL,48,3
+INC0448,11-10-2026 17:09,12-10-2026 01:57,Inventory System,Access,High,Resolved,L2 Support,Agent_07,8.8,8,5
+INC0449,26-06-2026 06:26,NULL,Finance App,Performance,Low,In Progress,L1 Support,Agent_20,NULL,48,2
+INC0450,10-05-2026 06:07,NULL,Inventory System,Data Issue,High,In Progress,Infrastructure,Agent_03,NULL,8,1
+INC0451,29-05-2026 21:04,30-05-2026 05:40,Payroll,Performance,High,Resolved,L1 Support,Agent_04,8.6,8,3
+INC0452,26-05-2026 19:04,28-05-2026 10:16,Payroll,Service Request,Low,Resolved,Infrastructure,Agent_05,39.2,48,5
+INC0453,17-10-2026 18:23,NULL,HR Portal,Bug,Low,Open,L1 Support,Agent_08,NULL,48,2
+INC0454,12-08-2026 08:53,12-08-2026 23:35,CRM,Data Issue,Medium,Closed,L2 Support,Agent_10,14.7,24,4
+INC0455,07-09-2026 17:06,08-09-2026 05:18,Inventory System,Performance,High,Closed,L2 Support,Agent_03,12.2,8,2
+INC0456,08-02-2026 00:54,09-02-2026 02:12,Inventory System,Performance,Medium,Resolved,Application Support,Agent_18,25.3,24,4
+INC0457,14-05-2026 17:57,17-05-2026 13:03,CRM,Performance,Low,Resolved,Infrastructure,Agent_10,67.1,48,3
+INC0458,10-03-2026 14:32,11-03-2026 12:26,Finance App,Integration,Medium,Resolved,L1 Support,Agent_17,21.9,24,NULL
+INC0459,13-03-2026 14:10,NULL,Finance App,Service Request,High,Open,Database Team,Agent_12,NULL,8,NULL
+INC0460,21-01-2026 07:48,22-01-2026 00:06,Finance App,Integration,Medium,Resolved,L2 Support,Agent_13,16.3,24,1
+INC0461,29-08-2026 14:56,NULL,HR Portal,Service Request,Critical,Open,Infrastructure,Agent_09,NULL,4,3
+INC0462,15-05-2026 18:34,16-05-2026 11:16,HR Portal,Integration,Medium,Resolved,L2 Support,Agent_13,16.7,24,5
+INC0463,25-04-2026 16:25,NULL,CRM,Integration,Medium,Open,Application Support,Agent_17,NULL,24,4
+INC0464,13-03-2026 14:10,13-03-2026 18:34,Finance App,Performance,High,Closed,L2 Support,Agent_20,4.4,8,2
+INC0465,02-03-2026 21:14,03-03-2026 02:32,CRM,Data Issue,Medium,Resolved,L1 Support,Agent_19,5.3,24,NULL
+INC0466,24-03-2026 20:53,25-03-2026 02:53,Finance App,Performance,Medium,Resolved,Infrastructure,Agent_02,6,24,5
+INC0467,21-10-2026 04:03,NULL,CRM,Integration,High,Open,Infrastructure,Agent_01,NULL,8,5
+INC0468,26-05-2026 02:13,NULL,Finance App,Performance,Medium,Open,Database Team,Agent_20,NULL,24,4
+INC0469,15-03-2026 18:52,16-03-2026 17:10,Payroll,Data Issue,Medium,Closed,Infrastructure,Agent_19,22.3,24,2
+INC0470,05-02-2026 07:24,05-02-2026 16:30,CRM,Performance,Medium,Resolved,Infrastructure,Agent_04,9.1,24,5
+INC0471,01-04-2026 15:57,03-04-2026 01:57,HR Portal,Access,Medium,Resolved,Database Team,Agent_05,34,24,5
+INC0472,04-10-2026 00:57,05-10-2026 14:33,Payroll,Access,Low,Closed,Infrastructure,Agent_14,37.6,48,4
+INC0473,28-04-2026 15:50,30-04-2026 02:44,Inventory System,Access,Medium,Resolved,Database Team,Agent_05,34.9,24,NULL
+INC0474,11-05-2026 15:49,NULL,Inventory System,Integration,High,In Progress,Database Team,Agent_09,NULL,8,3
+INC0475,07-04-2026 00:45,07-04-2026 23:33,HR Portal,Data Issue,Medium,Resolved,L1 Support,Agent_11,22.8,24,5
+INC0476,29-07-2026 11:06,29-07-2026 15:06,CRM,Integration,High,Closed,L2 Support,Agent_20,4,8,5
+INC0477,22-05-2026 21:25,24-05-2026 07:25,Finance App,Bug,Medium,Resolved,Infrastructure,Agent_18,34,24,4
+INC0478,05-09-2026 08:19,NULL,Finance App,Service Request,Medium,In Progress,Application Support,Agent_08,NULL,24,4
+INC0479,17-08-2026 22:10,18-08-2026 09:34,Inventory System,Service Request,High,Closed,Application Support,Agent_06,11.4,8,5
+INC0480,19-07-2026 20:00,NULL,Inventory System,Data Issue,Low,In Progress,Application Support,Agent_03,NULL,48,4
+INC0481,15-05-2026 07:23,15-05-2026 13:11,Inventory System,Service Request,High,Resolved,Infrastructure,Agent_10,5.8,8,4
+INC0482,30-01-2026 05:40,31-01-2026 18:28,Payroll,Performance,Medium,Resolved,Application Support,Agent_20,36.8,24,5
+INC0483,19-09-2026 16:44,19-09-2026 17:44,HR Portal,Performance,High,Resolved,Application Support,Agent_09,1,8,2
+INC0484,24-07-2026 11:42,25-07-2026 10:18,HR Portal,Access,Medium,Closed,Infrastructure,Agent_10,22.6,24,NULL
+INC0485,14-10-2026 18:22,NULL,Inventory System,Performance,Medium,In Progress,Database Team,Agent_13,NULL,24,2
+INC0486,22-10-2026 00:16,22-10-2026 08:34,Payroll,Bug,High,Closed,Application Support,Agent_17,8.3,8,5
+INC0487,12-05-2026 17:52,14-05-2026 08:22,Inventory System,Data Issue,Low,Resolved,L1 Support,Agent_11,38.5,48,4
+INC0488,23-08-2026 21:29,NULL,HR Portal,Bug,Low,Open,Application Support,Agent_13,NULL,48,4
+INC0489,23-04-2026 21:44,24-04-2026 11:32,Inventory System,Access,High,Resolved,L2 Support,Agent_08,13.8,8,5
+INC0490,28-05-2026 02:25,NULL,Inventory System,Performance,Medium,In Progress,Database Team,Agent_11,NULL,24,1
+INC0491,01-07-2026 06:57,02-07-2026 15:21,CRM,Service Request,Medium,Resolved,L1 Support,Agent_08,32.4,24,2
+INC0492,04-05-2026 08:13,NULL,Payroll,Performance,High,In Progress,Application Support,Agent_04,NULL,8,5
+INC0493,10-02-2026 21:42,12-02-2026 10:48,CRM,Bug,Medium,Resolved,Infrastructure,Agent_11,37.1,24,1
+INC0494,10-09-2026 18:55,11-09-2026 06:01,Payroll,Data Issue,High,Resolved,L1 Support,Agent_19,11.1,8,5
+INC0495,07-03-2026 01:33,09-03-2026 00:33,Payroll,Data Issue,Low,Resolved,L1 Support,Agent_15,47,48,5
+INC0496,03-03-2026 22:33,NULL,Finance App,Data Issue,Medium,In Progress,Infrastructure,Agent_04,NULL,24,1
+INC0497,16-06-2026 11:39,17-06-2026 10:45,CRM,Integration,Low,Resolved,L2 Support,Agent_12,23.1,48,3
+INC0498,05-04-2026 15:27,NULL,Payroll,Data Issue,High,In Progress,L2 Support,Agent_15,NULL,8,3
+INC0499,03-04-2026 18:08,NULL,Payroll,Performance,Low,In Progress,Infrastructure,Agent_14,NULL,48,1
+INC0500,15-07-2026 06:09,NULL,HR Portal,Performance,Low,In Progress,Database Team,Agent_16,NULL,48,4

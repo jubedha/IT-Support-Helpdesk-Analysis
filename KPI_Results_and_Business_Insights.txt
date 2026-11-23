@@ -1,0 +1,92 @@
+IT SERVICE DESK & INCIDENT MANAGEMENT ANALYSIS
+KPI CALCULATIONS AND BUSINESS INSIGHTS
+==================================================
+
+Project: IT Service Desk & Incident Management Analysis
+Database: Incident_Analysis
+Table: Incidents
+
+PURPOSE
+-------
+This document records the actual KPI results from the SQL analysis
+and explains what each result means for IT service desk performance.
+
+IMPORTANT
+---------
+Enter the actual values returned by your MySQL queries.
+Do not use estimated or assumed values.
+
+KPI RESULTS
+-----------
+
+1. TOTAL INCIDENTS
+   Actual result: 500
+   Business insight: 500
+   Example interpretation: Shows the total number of incidents
+   recorded in the dataset.
+
+2. RESOLVED INCIDENTS
+   Actual result: 339
+   Business insight: 339
+   Example interpretation: Shows how many incidents have a
+   Resolved or Closed status, according to the project's definition.
+
+3. OPEN INCIDENTS
+   Actual result: 161
+   Business insight: 161
+   Example interpretation: Shows the number of incidents still
+   requiring attention.
+
+4. RESOLUTION RATE
+   Actual result: 67.80%
+   Business insight: 67.80%
+   Example interpretation: Shows the proportion of incidents
+   marked Resolved or Closed out of total incidents.
+
+5. AVERAGE RESOLUTION TIME
+   Actual result:  23.29 hours
+   Business insight: 23.29 hours
+   Example interpretation: Shows the average time taken to resolve
+   incidents included in the calculation.
+
+6. SLA COMPLIANCE
+   Actual result: 51.92%
+   Business insight: 51.92%
+   Example interpretation: Shows the proportion of eligible incidents
+   resolved within their SLA target. Record the exact rule used.
+
+7. CUSTOMER SATISFACTION
+   Actual result: 3.05
+   Business insight:3.05
+   Example interpretation: Summarises the customer satisfaction
+   scores available in the dataset.
+
+8. SLA BREACH COUNT
+   Actual result: 163
+   Business insight: 163
+   Example interpretation: Counts incidents whose resolution time
+   exceeded the SLA target, using the project's defined rule.
+
+1. Incident Resolution Performance
+
+Out of 500 total incidents, 339 incidents (67.80%) have been resolved or closed, while 161 incidents (32.20%) remain open. This indicates that approximately one-third of the incidents still require attention. The support team should focus on reducing pending incidents and improving resolution efficiency.
+
+2. SLA Compliance and Service Performance
+
+The SLA compliance rate is 51.92%, while 163 incidents exceeded their SLA targets. This indicates that nearly half of the eligible completed incidents may not have been resolved within the agreed timeframe. The organization should investigate the reasons for SLA breaches, improve incident prioritization, and strengthen escalation procedures.
+
+3. Customer Satisfaction and Support Quality
+
+The average customer satisfaction score is 3.05. This provides an opportunity to improve the customer support experience. The organization should investigate customer feedback, identify recurring service issues, and focus on faster incident resolution and better communication.
+
+Overall conclusion:
+
+The analysis highlights opportunities to improve incident resolution efficiency, reduce SLA breaches, clear pending incidents, and enhance customer satisfaction. These improvements can help strengthen overall IT service desk performance.
+
+NOTES
+-----
+- Refer to the corresponding SQL files for the queries used.
+- Record the query result date if the dataset or analysis changes.
+- Explain any exclusions, NULL handling, or assumptions.
+- Keep the original dataset unchanged unless a documented cleaning
+  step is required.
